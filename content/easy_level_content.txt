@@ -1,0 +1,59 @@
+================================================================================
+DIFFICULTY LEVEL: EASY (Target: ~200 words | Questions: 1 | Grader Included)
+CURRICULUM: Digital Entrepreneurship (Core Entry-Level Skills)
+================================================================================
+
+--- ITEM 1 ---
+TITLE: Setting Up Your First Digital Storefront
+ID_SEED: easy-001
+TEXT:
+Building an online business starts with creating a digital home where customers can find you. Today, you do not need to write complex computer code to launch a professional website. No-code website builders allow beginners to set up a landing page, portfolio, or e-commerce shop in just a few hours. When choosing a platform, focus on simplicity, mobile responsiveness, and clear navigation. Your homepage should immediately answer three basic questions for every visitor: who you are, what you offer, and how they can buy or contact you. Use high-quality images and simple, direct language instead of confusing industry jargon. Make sure your contact details or checkout buttons are easy to spot on both desktop computers and mobile phones. A clean, fast-loading storefront builds instant trust with new visitors. Remember that your first website does not need to be perfect; it simply needs to be live so you can start testing your ideas with real people. Keep your design uncluttered, organize your products or services into clear categories, and test every link before sharing your website address with the public. Your digital storefront is your twenty-four-hour salesperson, working tirelessly to connect your skills with global customers.
+QUESTIONS:
+1. What are the three basic questions your homepage should immediately answer for every visitor?
+GRADER:
+- Criteria: User must identify (1) who the business/creator is, (2) what is being offered, and (3) how the visitor can buy or make contact.
+- Scoring: 100% if all three elements are clearly stated in their own words; 65% if two are mentioned; 30% if only one is mentioned; 0% if off-topic.
+
+--- ITEM 2 ---
+TITLE: Understanding Social Media Branding Basics
+ID_SEED: easy-002
+TEXT:
+Social media branding is how you present your business personality across platforms like Instagram, LinkedIn, X, or TikTok. Good branding makes your business recognizable even before someone reads your company name. Start by choosing two or three brand colors and one or two readable fonts to use consistently across all your posts and profile banners. Your profile picture should be a clear logo or a friendly, well-lit photo of yourself if you are building a personal brand. Write a short, compelling bio that explains who you help and includes a direct link to your website or offer. Consistency is far more important than posting every single day. Pick a realistic schedule, such as three times a week, and stick to it so your audience knows when to expect new updates. Focus on sharing helpful tips, behind-the-scenes looks at your work, and stories about how your product solves everyday problems. Avoid sounding like a pushy salesperson in every post. When people trust your voice and recognize your visual style, they are much more likely to engage with your content, share it with friends, and eventually become loyal paying customers.
+QUESTIONS:
+1. Why is visual and scheduling consistency important when building a social media brand?
+GRADER:
+- Criteria: User should explain that visual consistency makes the brand recognizable and builds trust, while scheduling consistency sets audience expectations and drives reliable engagement.
+- Scoring: 100% for linking consistency to recognition/trust/expectations; 50% for mentioning only visual consistency or only posting schedules; 0% for inaccurate or unrelated answers.
+
+--- ITEM 3 ---
+TITLE: Tracking Micro-Budgets for Solo Founders
+ID_SEED: easy-003
+TEXT:
+Managing money carefully is one of the most important habits for a new digital entrepreneur. Even if you start your business with very little capital, tracking every single dollar entering and leaving your account prevents costly surprises. Begin by separating your personal bank account from your business funds so your records stay clean and organized. Use a simple spreadsheet or a free mobile budgeting app to record all your expenses, such as website hosting, domain names, software subscriptions, and marketing costs. At the same time, log every sale or client payment as soon as it arrives. Review your numbers at the end of every week to see where your money is going. Many beginners lose money by signing up for expensive software tools they rarely use. Always ask yourself if a new tool will directly help you make sales or save significant time before paying for a monthly plan. Keeping your overhead costs low gives your business room to grow safely. When you understand your basic cash flow, you can make smart decisions, set fair prices for your work, and reinvest your early profits into tools that truly matter.
+QUESTIONS:
+1. What is the main benefit of separating your personal and business finances from day one?
+GRADER:
+- Criteria: User must note that separating accounts keeps financial records clean/organized, makes tracking cash flow/expenses accurate, and simplifies business decision-making.
+- Scoring: 100% for clear explanation of record organization and cash-flow clarity; 50% for a vague answer like "it looks professional"; 0% for incorrect statements.
+
+--- ITEM 4 ---
+TITLE: Mastering Daily Time Blocking at Home
+ID_SEED: easy-004
+TEXT:
+Working from home gives digital entrepreneurs wonderful freedom, but without a daily structure, it is easy to waste hours on distractions. Time blocking is a simple productivity method where you divide your day into dedicated blocks of time for specific tasks. Instead of keeping a long, stressful to-do list, assign each important task a clear start and end time on your calendar. For example, you might block nine to eleven in the morning for deep creative work like writing or designing, when your brain is freshest. Leave administrative tasks, such as answering emails and updating spreadsheets, for the afternoon when your energy naturally dips. During a focus block, turn off phone notifications, close unnecessary browser tabs, and inform family members that you are unavailable. Protect your scheduled blocks just like you would an important meeting with a paying client. Also remember to schedule short ten-minute breaks between blocks to stretch, drink water, and rest your eyes. At the end of each workday, spend five minutes planning tomorrow's blocks. This simple routine reduces stress, prevents procrastination, and ensures you make steady progress on your most important business goals every single day.
+QUESTIONS:
+1. How should you organize high-energy tasks versus low-energy administrative tasks when using time blocking?
+GRADER:
+- Criteria: User must state that high-energy/deep creative work should be scheduled during peak mental hours (e.g., morning), while administrative tasks (emails/spreadsheets) belong in lower-energy periods (e.g., afternoon).
+- Scoring: 100% if both task types are matched to appropriate energy windows; 50% if only one is correctly placed; 0% if reversed or missing.
+
+--- ITEM 5 ---
+TITLE: Writing a Clear Value Proposition
+ID_SEED: easy-005
+TEXT:
+A value proposition is a short, clear statement that explains why a customer should choose your product or service over anyone else's. Many new entrepreneurs make the mistake of talking only about technical features instead of real customer benefits. Customers do not just buy a drill; they buy the hole in the wall so they can hang a family photo. Similarly, your value proposition should focus on the specific problem you solve and the positive result the customer will experience. A simple formula you can use is: "I help [target audience] achieve [specific benefit] through [your product or service]." For example, instead of saying "I offer freelance graphic design," say "I help local coffee shops attract more foot traffic with eye-catching digital menus and social media graphics." Keep your statement free of buzzwords so anyone can understand it within five seconds. Test your value proposition by reading it aloud to a friend; if they look confused, simplify your words. Place this clear message right at the top of your website and social media profiles so potential buyers immediately know they are in the right place.
+QUESTIONS:
+1. Rewrite the generic statement "I build websites" into a stronger value proposition using the target audience, specific benefit, and service formula.
+GRADER:
+- Criteria: Response must identify a specific target audience, a clear measurable or tangible benefit, and the service provided (e.g., "I help fitness coaches book more clients through high-converting landing pages").
+- Scoring: 100% if all three components are present and clear; 65% if two components are included; 30% if it remains generic.
